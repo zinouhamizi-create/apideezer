@@ -1,0 +1,118 @@
+/* Reset CSS de base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #121212; /* Fond très sombre style appli musique */
+    color: white;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header */
+header {
+    text-align: center;
+    margin-bottom: 40px;
+    padding-top: 20px;
+}
+
+h1 {
+    font-size: 3rem;
+    background: linear-gradient(to right, #1db954, #191414); /* Un petit dégradé vert */
+    color: transparent; /* Astuce pour avoir du texte dégradé mais blanc si pas supporté */
+    color: #1db954; 
+}
+
+/* Barre de recherche */
+.search-box {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+input {
+    padding: 12px 20px;
+    width: 300px;
+    border-radius: 25px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    background: #333;
+    color: white;
+}
+
+button {
+    padding: 12px 20px;
+    border-radius: 25px;
+    border: none;
+    background-color: #1db954;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s;
+}
+
+button:hover {
+    transform: scale(1.05); /* Petit effet de zoom */
+    background-color: #1ed760;
+}
+
+/* Grille de résultats */
+.results-grid {
+    display: grid;
+    /* Responsive magique : crée autant de colonnes que possible */
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+/* Carte Musique */
+.music-card {
+    background-color: #181818;
+    padding: 15px;
+    border-radius: 10px;
+    transition: background-color 0.3s;
+    text-align: center;
+}
+
+.music-card:hover {
+    background-color: #282828;
+}
+
+.music-card img {
+    width: 100%;
+    border-radius: 5px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+.music-info {
+    margin-top: 15px;
+}
+
+.music-info h3 {
+    font-size: 1.1rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis; /* Coupe le texte trop long avec ... */
+}
+
+.music-info p {
+    color: #b3b3b3;
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+}
+
+audio {
+    width: 100%;
+    margin-top: 10px;
+    height: 30px;
+}
